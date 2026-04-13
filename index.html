@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title id="pageTitle">NexGen Digital | صفحات هبوط عالية التحويل</title>
+    <meta name="description" id="metaDesc" content="نصمم صفحات هبوط وتطبيقات ويب سريعة ومتجاوبة بأسعار تنافسية. احصل على استشارة مجانية الآن.">
+    <meta name="keywords" content="صفحات هبوط, تصميم مواقع, تسويق رقمي, AI, تحسين محركات البحث">
+    <meta name="author" content="NexGen Digital">
+    <meta property="og:title" id="ogTitle" content="NexGen Digital - تحويل رقمي بذكاء اصطناعي">
+    <meta property="og:description" id="ogDesc" content="صفحات هبوط احترافية مع ضمان زيادة التحويل. اطلب عرض سعر اليوم.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Tailwind CSS + Font Awesome + Chart.js -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    
+    <!-- Google Fonts (Cairo) مع Preconnect للسرعة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        * { font-family: 'Cairo', sans-serif; }
+        .transition-smooth { transition: all 0.3s ease; }
+        .theme-light { --bg-body: #f9fafb; --text-body: #1f2937; --card-bg: #ffffff; }
+        .theme-dark { --bg-body: #111827; --text-body: #f3f4f6; --card-bg: #1f2937; }
+        .theme-blue { --bg-body: #eff6ff; --text-body: #1e3a8a; --card-bg: #ffffff; }
+        body { background-color: var(--bg-body); color: var(--text-body); transition: 0.2s; }
+        .card { background-color: var(--card-bg); }
+        /* أنيميشن بسيط للأزرار */
+        .btn-hover:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .lazy-img { opacity: 0; transition: opacity 0.3s; }
+        .lazy-img.loaded { opacity: 1; }
+    </style>
+</head>
+<body class="theme-light">
+
+    <!-- شريط التنقل مع مبدل الثيمات -->
+    <nav class="bg-white/80 backdrop-blur-md shadow-sm fixed w-full z-20 top-0 start-0 dark:bg-gray-900/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-extrabold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">NexGen<span class="text-gray-800 dark:text-white">Digital</span></div>
+                <div class="hidden md:flex space-x-6 space-x-reverse">
+                    <a href="#services" class="hover:text-blue-600 transition">الخدمات</a>
+                    <a href="#projects" class="hover:text-blue-600 transition">أعمالنا</a>
+                    <a href="#dashboard" class="hover:text-blue-600 transition">لوحة التحكم</a>
+                    <a href="#contact" class="hover:text-blue-600 transition">تواصل</a>
+                </div>
+                <div class="flex items-center gap-3">
+                    <!-- مبدل الثيمات -->
+                    <button id="themeLight" class="p-2 rounded-full bg-gray-200 dark:bg-gray-700"><i class="fas fa-sun"></i></button>
+                    <button id="themeDark" class="p-2 rounded-full bg-gray-200 dark:bg-gray-700"><i class="fas fa-moon"></i></button>
+                    <button id="themeBlue" class="p-2 rounded-full bg-blue-200 dark:bg-blue-800"><i class="fas fa-palette"></i></button>
+                    <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-full shadow-md hover:bg-blue-700 transition">طلب عرض سعر</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي (Hero) -->
+    <section class="pt-32 pb-20 md:pt-40 md:pb-28 bg-gradient-to-br from-blue-50 via-white to-purple-50 dark:from-gray-800 dark:via-gray-900 dark:to-gray-800">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">حوِّل زوارك إلى <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">عملاء دائمين</span> <br> مع تصميمات مدعومة بالذكاء الاصطناعي</h1>
+            <p class="text-lg md:text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto mb-8">صفحات هبوط فائقة السرعة، متجاوبة 100%، ومُحسّنة SEO. نضمن زيادة تحويلك بنسبة تصل إلى 250%.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" class="bg-blue-600 text-white px-8 py-4 rounded-xl text-lg font-semibold shadow-lg btn-hover transition">ابدأ مشروعك الآن <i class="fas fa-arrow-left mr-2"></i></a>
+                <a href="#projects" class="border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-xl text-lg font-semibold hover:bg-blue-50 transition">شاهد أعمالنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات -->
+    <section id="services" class="py-20 bg-white dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">خدماتنا <span class="text-blue-600">المدعومة بالذكاء الاصطناعي</span></h2>
+                <p class="text-gray-500 dark:text-gray-400 max-w-2xl mx-auto">نستخدم أحدث أدوات AI لتحليل سلوك المستخدم وتحسين التحويل.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 bg-gray-50 dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-md transition text-center group">
+                    <div class="w-16 h-16 bg-blue-100 dark:bg-blue-900 rounded-full flex items-center justify-center mx-auto mb-5"><i class="fas fa-rocket text-2xl text-blue-600"></i></div>
+                    <h3 class="text-xl font-bold mb-2">صفحات هبوط عالية التحويل</h3>
+                    <p class="text-gray-600 dark:text-gray-300">اختبار A/B وتحليلات حرارية باستخدام AI لضمان أعلى نسبة تحويل.</p>
+                </div>
+                <div class="p-6 bg-gray-50 dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-md transition text-center group">
+                    <div class="w-16 h-16 bg-purple-100 dark:bg-purple-900 rounded-full flex items-center justify-center mx-auto mb-5"><i class="fas fa-code text-2xl text-purple-600"></i></div>
+                    <h3 class="text-xl font-bold mb-2">تطبيقات ويب سريعة</h3>
+                    <p class="text-gray-600 dark:text-gray-300">باستخدام Tailwind CSS وJavaScript الحديث وتحسين Core Web Vitals.</p>
+                </div>
+                <div class="p-6 bg-gray-50 dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-md transition text-center group">
+                    <div class="w-16 h-16 bg-green-100 dark:bg-green-900 rounded-full flex items-center justify-center mx-auto mb-5"><i class="fas fa-robot text-2xl text-green-600"></i></div>
+                    <h3 class="text-xl font-bold mb-2">تحسين SEO بالذكاء الاصطناعي</h3>
+                    <p class="text-gray-600 dark:text-gray-300">تحليل الكلمات المفتاحية وتحسين البنية لتصدر نتائج البحث.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المشاريع السابقة (شبكة صور قابلة للتخصيص) -->
+    <section id="projects" class="py-20 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">أحدث <span class="text-blue-600">أعمالنا</span></h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- يمكنك استبدال الصور بروابط حقيقية -->
+                <div class="group relative overflow-hidden rounded-xl shadow-md"><img src="https://picsum.photos/id/1/600/400" alt="مشروع 1" class="w-full h-64 object-cover transition duration-300 group-hover:scale-105 lazy-img"><div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition flex items-center justify-center"><span class="text-white font-bold">متجر إلكتروني</span></div></div>
+                <div class="group relative overflow-hidden rounded-xl shadow-md"><img src="https://picsum.photos/id/20/600/400" alt="مشروع 2" class="w-full h-64 object-cover transition duration-300 group-hover:scale-105 lazy-img"><div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition flex items-center justify-center"><span class="text-white font-bold">صفحة هبوط شركة ناشئة</span></div></div>
+                <div class="group relative overflow-hidden rounded-xl shadow-md"><img src="https://picsum.photos/id/26/600/400" alt="مشروع 3" class="w-full h-64 object-cover transition duration-300 group-hover:scale-105 lazy-img"><div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition flex items-center justify-center"><span class="text-white font-bold">منصة تعليمية</span></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- لوحة تحكم مصغرة مع رسم بياني (Chart.js) -->
+    <section id="dashboard" class="py-20 bg-white dark:bg-gray-900">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-bold">لوحة تحكم <span class="text-blue-600">تحليلات ذكية</span></h2>
+                <p class="text-gray-500">مثال تفاعلي يوضح أداء حملات التسويق الرقمي</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card p-4 rounded-2xl shadow">
+                    <canvas id="conversionChart" width="400" height="300"></canvas>
+                </div>
+                <div class="card p-6 rounded-2xl shadow">
+                    <h3 class="text-xl font-bold mb-4">إحصائيات سريعة (آخر 30 يوم)</h3>
+                    <ul class="space-y-3">
+                        <li><i class="fas fa-chart-line text-blue-500 w-6"></i> زوار فريدون: <strong>12,450</strong> <span class="text-green-500">+18%</span></li>
+                        <li><i class="fas fa-mouse-pointer text-blue-500 w-6"></i> نسبة النقر (CTR): <strong>4.8%</strong> <span class="text-green-500">+1.2%</span></li>
+                        <li><i class="fas fa-shopping-cart text-blue-500 w-6"></i> تحويلات: <strong>342</strong> <span class="text-green-500">+45</span></li>
+                        <li><i class="fas fa-tachometer-alt text-blue-500 w-6"></i> سرعة التحميل: <strong>0.4s</strong> (فائقة)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- نموذج اتصال مع Web3Forms (مجاني وفعال) -->
+    <section id="contact" class="py-20 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">احصل على <span class="text-blue-600">استشارة مجانية</span></h2>
+            <p class="mb-8">املأ النموذج وسنرد عليك خلال 24 ساعة</p>
+            <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-md text-right">
+                <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE"> <!-- استبدل بالمفتاح الخاص بك من Web3Forms -->
+                <input type="hidden" name="subject" value="طلب استشارة جديد من صفحة الهبوط">
+                <input type="hidden" name="from_name" value="NexGen Digital Landing">
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <input type="text" name="name" placeholder="الاسم الكامل" class="w-full p-3 border rounded-xl" required>
+                    <input type="email" name="email" placeholder="البريد الإلكتروني" class="w-full p-3 border rounded-xl" required>
+                </div>
+                <textarea name="message" rows="4" placeholder="أخبرنا عن مشروعك..." class="w-full p-3 border rounded-xl mb-6" required></textarea>
+                <div class="text-center">
+                    <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-xl text-lg font-semibold transition">إرسال الطلب <i class="fas fa-paper-plane"></i></button>
+                    <p id="formStatus" class="mt-4 text-sm"></p>
+                </div>
+            </form>
+            <p class="text-xs text-gray-400 mt-6">*باستخدام Web3Forms - رسائلك تصل مباشرة إلى بريدك الإلكتروني.</p>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center">
+        <p>© 2025 NexGen Digital - جميع الحقوق محفوظة | تصميم متجاوب بأعلى معايير الأداء</p>
+    </footer>
+
+    <script>
+        // ========== 1. إعداد الرسم البياني ==========
+        const ctx = document.getElementById('conversionChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['أسبوع 1', 'أسبوع 2', 'أسبوع 3', 'أسبوع 4'],
+                datasets: [{
+                    label: 'نسبة التحويل %',
+                    data: [2.5, 3.2, 4.0, 5.1],
+                    borderColor: '#2563eb',
+                    backgroundColor: 'rgba(37,99,235,0.1)',
+                    tension: 0.3,
+                    fill: true
+                }]
+            },
+            options: { responsive: true, plugins: { legend: { position: 'top' } } }
+        });
+
+        // ========== 2. تبديل الثيمات (Dark/Light/Blue) ==========
+        const body = document.body;
+        document.getElementById('themeLight').onclick = () => body.className = 'theme-light';
+        document.getElementById('themeDark').onclick = () => body.className = 'theme-dark';
+        document.getElementById('themeBlue').onclick = () => body.className = 'theme-blue';
+
+        // ========== 3. معالجة نموذج الاتصال (Web3Forms) ==========
+        const form = document.getElementById('contactForm');
+        const statusDiv = document.getElementById('formStatus');
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            statusDiv.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري الإرسال...';
+            const formData = new FormData(form);
+            try {
+                const response = await fetch(form.action, { method: 'POST', body: formData });
+                const result = await response.json();
+                if(result.success) {
+                    statusDiv.innerHTML = '✅ تم إرسال طلبك بنجاح! سنتواصل معك قريباً.';
+                    statusDiv.classList.add('text-green-600');
+                    form.reset();
+                } else {
+                    statusDiv.innerHTML = '❌ حدث خطأ، يرجى المحاولة مرة أخرى.';
+                    statusDiv.classList.add('text-red-600');
+                }
+            } catch(error) {
+                statusDiv.innerHTML = '❌ فشل الإرسال. تأكد من اتصال الإنترنت.';
+                statusDiv.classList.add('text-red-600');
+            }
+        });
+
+        // ========== 4. Lazy Loading للصور ==========
+        const lazyImages = document.querySelectorAll('.lazy-img');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    const img = entry.target;
+                    img.classList.add('loaded');
+                    observer.unobserve(img);
+                }
+            });
+        });
+        lazyImages.forEach(img => observer.observe(img));
+
+        // ========== 5. تمرير سلس للروابط ==========
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if(href === "#" || href === "") return;
+                const target = document.querySelector(href);
+                if(target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+  </html>
